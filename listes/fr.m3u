@@ -1,0 +1,413 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="7Info.ci" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="Français" group-title="TV | Français",7 Info
+https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 tvg-id="AfricanewsFrench.fr" tvg-logo="https://i.imgur.com/5UxU4zc.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Africanews French
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1 tvg-id="arte.fr" tvg-logo="https://i.imgur.com/ecXMjNl.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",arte (FR/DE)
+https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-country="BE" tvg-language="Français" group-title="TV | Français",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-logo="https://i.imgur.com/bWxjtuJ.png" tvg-country="BJ" tvg-language="Français" group-title="TV | Français",Benin TV Junior
+https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-logo="https://i.imgur.com/psqIHn4.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",BFM Business
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFMLyon.fr" tvg-logo="https://i.imgur.com/0uiiZRo.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",BFM Lyon
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-logo="https://i.imgur.com/YJCcczD.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",BFM TV
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BIPTV.fr" tvg-logo="https://i.imgur.com/YQjm4U5.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",BIP TV
+https://hls-biptv.archistream.live/hls/master.m3u8
+#EXTINF:-1 tvg-id="Canal32.fr" tvg-logo="https://i.imgur.com/lAsE6kN.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Canal 32
+https://canal32-lineaire.b-cdn.net/master.m3u8
+#EXTINF:-1 tvg-id="CaviTV.gn" tvg-logo="https://i.imgur.com/kwXzUwd.png" tvg-country="GN" tvg-language="Français" group-title="TV | Français",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-logo="https://i.imgur.com/BwhledK.png" tvg-country="CN" tvg-language="Français" group-title="TV | Français",CGTN French
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-logo="https://i.imgur.com/G4niWUp.png" tvg-country="BJ" tvg-language="Français" group-title="TV | Français",Daabaaru TV
+https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1 tvg-id="DigitalChannel.bj" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" tvg-country="BJ" tvg-language="Français" group-title="TV | Français",Digital Channel
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
+#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg" tvg-country="CM" tvg-language="Français" group-title="TV | Français",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+#EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-logo="https://i.imgur.com/5A0Wnrv.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Euronews French
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-id="FilinfoTV.bf" tvg-logo="https://i.imgur.com/KG93Tvn.png" tvg-country="BF" tvg-language="Français" group-title="TV | Français",Filinfo TV
+https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" tvg-country="FR" tvg-language="Français" group-title="TV | Français",France 24 Français
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="HANDICAPTV.fr" tvg-logo="https://i.imgur.com/vXbAeD0.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",HANDICAP TV
+https://srv.webtvmanager.fr:3697/stream/play.m3u8
+#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm" tvg-logo="https://i.imgur.com/zzG1S2n.png" tvg-country="CM" tvg-language="Français" group-title="TV | Français",Laura Dave Media TV
+https://streaming.lauradavemedia.com/ldm/index.m3u8
+#EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr" tvg-logo="https://i.imgur.com/a8RuRUQ.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Le Figaro TV Ile-de-France
+https://static.lefigaro.fr/secom/tnt.m3u8
+#EXTINF:-1 tvg-id="LougaTV.sn" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" tvg-country="SN" tvg-language="Français" group-title="TV | Français",Louga TV
+https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="MaxTV.ch" tvg-logo="https://i.imgur.com/13PjEk8.png" tvg-country="CH" tvg-language="Français" group-title="TV | Français",Max TV
+https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
+#EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-logo="https://i.imgur.com/a20DHnj.png" tvg-country="MA" tvg-language="Français" group-title="TV | Français",Medi1TV Afrique
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+#EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" tvg-country="MA" tvg-language="Français" group-title="TV | Français",Medi1TV Maghreb
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+#EXTINF:-1 tvg-id="MonacoInfo.mc" tvg-logo="https://i.imgur.com/dIrKYH7.png" tvg-country="MC" tvg-language="Français" group-title="TV | Français",Monaco Info
+https://webtv.monacoinfo.com/live/prod/index.m3u8
+#EXTINF:-1 tvg-id="NWEconomie.tg" tvg-logo="https://i.imgur.com/OmlFQa8.png" tvg-country="TG" tvg-language="Français" group-title="TV | Français",NW Economie
+https://hls.newworldtv.com/nw-economie/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo.tg" tvg-logo="https://i.imgur.com/UDEY91v.png" tvg-country="TG" tvg-language="Français" group-title="TV | Français",NW Info
+https://hls.newworldtv.com/nw-info/video/live.m3u8
+#EXTINF:-1 tvg-id="RTLZwee.lu" tvg-logo="https://i.imgur.com/7SmCtyy.png" tvg-country="LU" tvg-language="Français" group-title="TV | Français",RTL Zwee
+https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-logo="https://i.imgur.com/vNCVLuO.png" tvg-country="BI" tvg-language="Français" group-title="TV | Français",RTNB Divertissement
+https://tv2-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="RTNBTV.bi" tvg-logo="https://i.imgur.com/xfR5P9F.png" tvg-country="BI" tvg-language="Français" group-title="TV | Français",RTNB TV
+https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="Savoirmedia.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png" tvg-country="CA" tvg-language="Français" group-title="TV | Français",Savoir media
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1 tvg-id="TebeoTV.fr" tvg-logo="https://i.imgur.com/WdZWBEd.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Tebeo TV
+https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionEspoir47.tg" tvg-logo="https://i.imgur.com/utBh0xL.png" tvg-country="TG" tvg-language="Français" group-title="TV | Français",Television Espoir 47
+https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
+#EXTINF:-1 tvg-id="TV3V.fr" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" tvg-country="FR" tvg-language="Français" group-title="TV | Français",TV3V
+https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV7Colmar.fr" tvg-logo="https://i.imgur.com/kSdGi43.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",TV7 Colmar
+https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleTchad.td" tvg-logo="https://i.imgur.com/udSzfHD.png" tvg-country="TD" tvg-language="Français" group-title="TV | Français",Télé Tchad
+https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
+#EXTINF:-1 tvg-id="VosgesTV.fr" tvg-logo="https://i.imgur.com/7y7ancc.png" tvg-country="FR" tvg-language="Français" group-title="TV | Français",Vosges TV
+https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZitataTV.mq" tvg-logo="https://i.imgur.com/KJmefse.png" tvg-country="MQ" tvg-language="Français" group-title="TV | Français",Zitata TV
+https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:1920 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Ada & Zangemann (2024)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Ada-zangemann-un-conte-sur-les-logiciels-le-skateboard-et-la-glace-%C3%A0-la-framboise.webm/Ada-zangemann-un-conte-sur-les-logiciels-le-skateboard-et-la-glace-%C3%A0-la-framboise.webm.1080p.vp9.webm
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Aladin ou la Lampe merveilleuse (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Aladin_ou_la_lampe_merveilleuse_%281906%29.webm/Aladin_ou_la_lampe_merveilleuse_%281906%29.webm.480p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Ali Baba et les quarante voleurs (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Ali_Baba_et_les_quarante_voleurs_%281907%29.webm/Ali_Baba_et_les_quarante_voleurs_%281907%29.webm.480p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Ali Baba et les Quarante Voleurs (1902)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Ali_Baba_et_les_40_voleurs_%281902%29.webm/Ali_Baba_et_les_40_voleurs_%281902%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Anaïc ou le Balafré (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Ana%C3%AFc_ou_le_Balafr%C3%A9_%281908%29.webm/Ana%C3%AFc_ou_le_Balafr%C3%A9_%281908%29.webm.480p.vp9.webm
+#EXTINF:1740 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Bandits en automobile (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/1912-victorin_jasset-bandits_en_automobile.webm/1912-victorin_jasset-bandits_en_automobile.webm.240p.vp9.webm
+#EXTINF:900 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Cendrillon ou La Pantoufle merveilleuse (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/58/Cendrillon_ou_la_pantoufle_merveilleuse_%281907%29.webm/Cendrillon_ou_la_pantoufle_merveilleuse_%281907%29.webm.480p.vp9.webm
+#EXTINF:1440 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Cendrillon ou la Pantoufle mystérieuse (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Cendrillon_%281913%29.webm/Cendrillon_%281913%29.webm.240p.vp9.webm
+#EXTINF:840 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Christophe Colomb (1904)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Christopher_Columbus_%281904%29.webm/Christopher_Columbus_%281904%29.webm.480p.vp9.webm
+#EXTINF:4500 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Crainquebille (1922)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Crainquebille_%281922%29.webm/Crainquebille_%281922%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Deux cents milles sous les mers (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Deux_Cents_Mille_Lieues_sous_les_mers_ou_le_Cauchemar_du_p%C3%AAcheur_%281907%29_par_Georges_M%C3%A9li%C3%A8s.webm/Deux_Cents_Mille_Lieues_sous_les_mers_ou_le_Cauchemar_du_p%C3%AAcheur_%281907%29_par_Georges_M%C3%A9li%C3%A8s.webm.1080p.vp9.webm
+#EXTINF:4920 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Finis terrae (1929)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Finis_Terrae_%281929%29_by_Jean_Epstein.webm/Finis_Terrae_%281929%29_by_Jean_Epstein.webm.480p.vp9.webm
+#EXTINF:2580 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Fièvre (1921)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/09/Fi%C3%A8vre_%281921%29.webm/Fi%C3%A8vre_%281921%29.webm.480p.vp9.webm
+#EXTINF:7740 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Gribiche (1926)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Gribiche_%281926%29.webm/Gribiche_%281926%29.webm.480p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Hallucinations pharmaceutiques (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/Hallucinations_pharmaceutiques_ou_le_Truc_du_potard_%281908%29.webm/Hallucinations_pharmaceutiques_ou_le_Truc_du_potard_%281908%29.webm.480p.vp9.webm
+#EXTINF:1080 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Hydrothérapie fantastique (1910)
+https://upload.wikimedia.org/wikipedia/commons/e/e2/Hydroth%C3%A9rapie_fantastique_%281909%29.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Jack le ramoneur (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Jack_le_ramoneur_%281906%29.webm/Jack_le_ramoneur_%281906%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Jeanne d'Arc (1900)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/63/Jeanne_d%27Arc_%281900%29.webm/Jeanne_d%27Arc_%281900%29.webm.480p.vp9.webm
+#EXTINF:660 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Affaire Dreyfus (1899)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/The_Dreyfus_Affair_%281899_film%29.webm/The_Dreyfus_Affair_%281899_film%29.webm.240p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Araignée d'or (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/L%27Araignee_d%27or_%281908%29.ogv/L%27Araignee_d%27or_%281908%29.ogv.240p.vp9.webm
+#EXTINF:840 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Assassinat du duc de Guise (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/L%27Assassinat_du_duc_de_Guise_%281908%29.webm/L%27Assassinat_du_duc_de_Guise_%281908%29.webm.240p.vp9.webm
+#EXTINF:9780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Atlantide (1921)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/L%27Atlantide_%281921%29_par_Jacques_Feyder.webm/L%27Atlantide_%281921%29_par_Jacques_Feyder.webm.480p.vp9.webm
+#EXTINF:4320 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Auberge rouge (1923)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/L%27Auberge_rouge_%281923%29_by_Jean_Epstein.webm/L%27Auberge_rouge_%281923%29_by_Jean_Epstein.webm.480p.vp9.webm
+#EXTINF:660 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Hôtel du silence (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/L%27h%C3%B4tel_du_silence_%281908%29.webm/L%27h%C3%B4tel_du_silence_%281908%29.webm.480p.vp9.webm
+#EXTINF:2340 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Invitation au voyage (1927)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/L%27invitation_au_voyage_%281927%29.webm/L%27invitation_au_voyage_%281927%29.webm.480p.vp9.webm
+#EXTINF:1200 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Or qui brûle (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Het_vervloekte_geld_%281912%29.webm/Het_vervloekte_geld_%281912%29.webm.480p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",L'Éclipse du soleil en pleine lune (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/L%27%C3%A9clipse_du_soleil_en_pleine_lune_%281907%29.webm/L%27%C3%A9clipse_du_soleil_en_pleine_lune_%281907%29.webm.480p.vp9.webm
+#EXTINF:840 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Belle au bois dormant (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/La_belle_au_bois_dormant_%281908%29.webm/La_belle_au_bois_dormant_%281908%29.webm.480p.vp9.webm
+#EXTINF:4620 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Belle Nivernaise (1924)
+https://upload.wikimedia.org/wikipedia/commons/9/90/La_Belle_Nivernaise_%281924%29_by_Jean_Epstein.webm
+#EXTINF:3000 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Cigarette (1919)
+https://upload.wikimedia.org/wikipedia/commons/2/2e/La_Cigarette_%281919%29.webm
+#EXTINF:1920 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Coquille et le Clergyman (1928)
+https://upload.wikimedia.org/wikipedia/commons/5/5e/La_Coquille_et_le_Clergyman_%281928%29.webm
+#EXTINF:3540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Dame de Monsoreau (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fd/La_dame_de_Monsoreau_%281913%29.webm/La_dame_de_Monsoreau_%281913%29.webm.480p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Disparition d'Onésime (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c5/La_disparition_d%27On%C3%A9sime_%281913%29.webm/La_disparition_d%27On%C3%A9sime_%281913%29.webm.480p.vp9.webm
+#EXTINF:3960 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Femme de nulle part (1922)
+https://upload.wikimedia.org/wikipedia/commons/d/de/La_Femme_de_nulle_part_%281921%29.webm
+#EXTINF:7680 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Femme rêvée (1929)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3d/An_Ideal_Woman_%281929%29.webm/An_Ideal_Woman_%281929%29.webm.480p.vp9.webm
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Fée Carabosse ou le Poignard fatal (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b7/La_F%C3%A9e_Carabosse_ou_le_Poignard_fatal_%28Georges_M%C3%A9li%C3%A8s%2C_1906%29.webm/La_F%C3%A9e_Carabosse_ou_le_Poignard_fatal_%28Georges_M%C3%A9li%C3%A8s%2C_1906%29.webm.480p.vp9.webm
+#EXTINF:1440 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Hantise (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/La_hantise_%281912%29.webm/La_hantise_%281912%29.webm.480p.vp9.webm
+#EXTINF:5640 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La jeune Belgique (1922)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/La_Jeune_Belgique_%281922%29.webm/La_Jeune_Belgique_%281922%29.webm.480p.vp9.webm
+#EXTINF:5820 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Libre Belgique (1921)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/La_Libre_Belgique_%281921%29.webm/La_Libre_Belgique_%281921%29.webm.480p.vp9.webm
+#EXTINF:900 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Légende de Rip Van Winkle (1905)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/La_L%C3%A9gende_de_Rip_Van_Winckle_%28Georges_M%C3%A9li%C3%A8s%2C_1905%29.webm/La_L%C3%A9gende_de_Rip_Van_Winckle_%28Georges_M%C3%A9li%C3%A8s%2C_1905%29.webm.480p.vp9.webm
+#EXTINF:840 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Légende du Fantôme (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/La_legende_du_fantome_%281908%29_-_yt.webm/La_legende_du_fantome_%281908%29_-_yt.webm.240p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La maison du Fantoche (1921)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/La_maison_du_fantoche_%28Emile_Cohl_-_1916%29.webm/La_maison_du_fantoche_%28Emile_Cohl_-_1916%29.webm.1080p.vp9.webm
+#EXTINF:1500 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Mer des corbeaux (1931)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Mor%27vran_%281930%29.webm/Mor%27vran_%281930%29.webm.1080p.vp9.webm
+#EXTINF:1020 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Poule aux œufs d'or (1905)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/68/La_poule_aux_oeufs_d%27or_%28spanish_intertitles%2C_1905%29.ogv/La_poule_aux_oeufs_d%27or_%28spanish_intertitles%2C_1905%29.ogv.240p.vp9.webm
+#EXTINF:2460 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Tare (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/La_Tare_%281911%29.webm/La_Tare_%281911%29.webm.240p.vp9.webm
+#EXTINF:4260 tvg-type="movie" tvg-language="Français" group-title="Films | Français",La Tulipe d'or (1914)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/33/La_Fille_de_Delft_%281913%29.webm/La_Fille_de_Delft_%281913%29.webm.480p.vp9.webm
+#EXTINF:6360 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Brasier ardent (1923)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f6/Le_Brasier_ardent_%281923%29.webm/Le_Brasier_ardent_%281923%29.webm.1080p.vp9.webm
+#EXTINF:6900 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Chevalier de Maison-Rouge (1914)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/81/Le_Chevalier_de_Maison-Rouge_%281914%29.webm/Le_Chevalier_de_Maison-Rouge_%281914%29.webm.480p.vp9.webm
+#EXTINF:960 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Chevalier des neiges (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/The_Knight_of_the_Snows_%281912%29.webm/The_Knight_of_the_Snows_%281912%29.webm.240p.vp9.webm
+#EXTINF:10380 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Comte de Monte-Cristo (1918)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Le_Comte_de_Monte-Cristo_%281918%29.webm/Le_Comte_de_Monte-Cristo_%281918%29.webm.480p.vp9.webm
+#EXTINF:1020 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Cœur et l'Argent (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/The_Heart_and_Money_1912_LOUIS_FEUILLADE_LEONCE_PERRET_Le_coeur_et_l_argent.webm/The_Heart_and_Money_1912_LOUIS_FEUILLADE_LEONCE_PERRET_Le_coeur_et_l_argent.webm.480p.vp9.webm
+#EXTINF:3000 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Diamant noir (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/99/Le_diamant_noir_%281913%29.webm/Le_diamant_noir_%281913%29.webm.480p.vp9.webm
+#EXTINF:900 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Fils de Locuste (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Le_fils_de_Locuste_%281911%29.webm/Le_fils_de_Locuste_%281911%29.webm.240p.vp9.webm
+#EXTINF:960 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le fils du diable fait la noce à Paris (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/Le_Fils_du_diable_%281906%29.webm/Le_Fils_du_diable_%281906%29.webm.240p.vp9.webm
+#EXTINF:6300 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Lion des Mogols (1924)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/The_Lion_of_the_Moguls_-_Le_Lion_des_Mogols_%281924%29_dir._Jean_Epstein.webm/The_Lion_of_the_Moguls_-_Le_Lion_des_Mogols_%281924%29_dir._Jean_Epstein.webm.1080p.vp9.webm
+#EXTINF:2640 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Mystère des roches de Kador (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Le_Myst%C3%A8re_des_roches_de_Kador_%281912%29.webm/Le_Myst%C3%A8re_des_roches_de_Kador_%281912%29.webm.240p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Nouveau seigneur du village (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/Le_Nouveau_Seigneur_du_village_%281908%29.webm/Le_Nouveau_Seigneur_du_village_%281908%29.webm.480p.vp9.webm
+#EXTINF:1260 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Palais des mille et une nuits (1905)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3b/Le_Palais_des_mille_et_une_nuits_%281905%29.webm/Le_Palais_des_mille_et_une_nuits_%281905%29.webm.480p.vp9.webm
+#EXTINF:660 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le petit Poucet (1909)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Le_Petit_Poucet_%281909%29.webm/Le_Petit_Poucet_%281909%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Raid Paris-Monte Carlo en deux heures (1904)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Le_Raid_Paris%E2%80%93Monte_Carlo_en_deux_heures_%281905%29.webm/Le_Raid_Paris%E2%80%93Monte_Carlo_en_deux_heures_%281905%29.webm.480p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Retour d'Ulysse (1909)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/The_Return_of_Ulysses_%281908%29.webm/The_Return_of_Ulysses_%281908%29.webm.480p.vp9.webm
+#EXTINF:1020 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Royaume des fées (1903)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/Le_Royaume_des_f%C3%A9es_%28Georges_M%C3%A9li%C3%A8s%2C_1903%29.webm/Le_Royaume_des_f%C3%A9es_%28Georges_M%C3%A9li%C3%A8s%2C_1903%29.webm.480p.vp9.webm
+#EXTINF:1080 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le secret de l'acier (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Le_secret_de_l%27acier_%281912%29.webm/Le_secret_de_l%27acier_%281912%29.webm.480p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Spectre rouge (1907)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/Le_Spectre_rouge_%281907%29.webm/Le_Spectre_rouge_%281907%29.webm.480p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Voyage dans la Lune (1902)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_Voyage_dans_la_Lune_%281902%29.webm/Le_Voyage_dans_la_Lune_%281902%29.webm.1080p.vp9.webm
+#EXTINF:900 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Voyage de la famille Bourrichon (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/Le_Voyage_de_la_famille_Bourrichon_%281913%29.webm/Le_Voyage_de_la_famille_Bourrichon_%281913%29.webm.240p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Voyage sur Jupiter (1909)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Le_voyage_sur_Jupiter_%281909%29.webm/Le_voyage_sur_Jupiter_%281909%29.webm.240p.vp9.webm
+#EXTINF:1260 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Le Voyage à travers l'impossible (1904)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm/Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm.480p.vp9.webm
+#EXTINF:3000 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Amours de la reine Élisabeth (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/Les_Amours_de_la_reine_%C3%89lisabeth_%281912%29.webm/Les_Amours_de_la_reine_%C3%89lisabeth_%281912%29.webm.240p.vp9.webm
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Aventures de Robinson Crusoé (1902)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fb/Les_Aventures_de_Robinson_Cruso%C3%A9_%281902%29.webm/Les_Aventures_de_Robinson_Cruso%C3%A9_%281902%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les chalands (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Les_Chalands_%281911%29.webm/Les_Chalands_%281911%29.webm.480p.vp9.webm
+#EXTINF:1560 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Cinq Gentlemen maudits (1920)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/21/Les_cinq_Gentlemen_maudits_%281920%29.webm/Les_cinq_Gentlemen_maudits_%281920%29.webm.240p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Hallucinations du baron de Münchhausen (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Les_Hallucinations_du_baron_de_Munchausen_%281911%29.webm/Les_Hallucinations_du_baron_de_Munchausen_%281911%29.webm.480p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Invisibles (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e2/Les_Invisibles_%28incomplete%2C_1905%29_-_yt.webm/Les_Invisibles_%28incomplete%2C_1905%29_-_yt.webm.240p.vp9.webm
+#EXTINF:2220 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Jeux olympiques d'hiver, Chamonix 1924 (1925)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/The_Olympic_Games_Held_at_Chamonix_in_1924_%281925%29_by_Jean_de_Rovera.webm/The_Olympic_Games_Held_at_Chamonix_in_1924_%281925%29_by_Jean_de_Rovera.webm.480p.vp9.webm
+#EXTINF:1320 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Les Quatre cents farces du diable (1906)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Les_Quat%27Cents_Farces_du_diable_%28Georges_M%C3%A9li%C3%A8s%2C_1906%29.webm/Les_Quat%27Cents_Farces_du_diable_%28Georges_M%C3%A9li%C3%A8s%2C_1906%29.webm.480p.vp9.webm
+#EXTINF:840 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Léonce aime les morilles (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/L%C3%A9once_aime_les_morilles_%281913%29.webm/L%C3%A9once_aime_les_morilles_%281913%29.webm.480p.vp9.webm
+#EXTINF:1080 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Mademoiselle de La Seiglière (1920)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Mademoiselle_de_la_Seigli%C3%A8re_%281921%29.webm/Mademoiselle_de_la_Seigli%C3%A8re_%281921%29.webm.240p.vp9.webm
+#EXTINF:3000 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Maudite soit la guerre (1914)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/Maudite_soit_la_guerre_%281914%29.webm/Maudite_soit_la_guerre_%281914%29.webm.480p.vp9.webm
+#EXTINF:5280 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Mauprat (1926)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Mauprat_%281926%29.webm/Mauprat_%281926%29.webm.1080p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Max en convalescence (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e2/Max_en_convalescence_%281911%29.webm/Max_en_convalescence_%281911%29.webm.480p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Max prend un bain (1910)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/50/Max_prend_un_bain_%281910%29.webm/Max_prend_un_bain_%281910%29.webm.480p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Max veut faire du théâtre (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Max_et_Jane_veulent_faire_du_th%C3%A9%C3%A2tre_-_Film_1912.webm/Max_et_Jane_veulent_faire_du_th%C3%A9%C3%A2tre_-_Film_1912.webm.480p.vp9.webm
+#EXTINF:1320 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Mon oncle Benjamin (1924)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Mon_Oncle_Benjamin_%281924%29.webm/Mon_Oncle_Benjamin_%281924%29.webm.240p.vp9.webm
+#EXTINF:3660 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Nosferatu le vampire (1922)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Nosferatu_le_vampire-Film_Murnau_1922.webm/Nosferatu_le_vampire-Film_Murnau_1922.webm.240p.vp9.webm
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Onésime débute au théâtre (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/On%C3%A9sime_d%C3%A9bute_au_th%C3%A9%C3%A2tre_%281913%29.webm/On%C3%A9sime_d%C3%A9bute_au_th%C3%A9%C3%A2tre_%281913%29.webm.480p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Onésime horloger (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Onesime_Horloger_%281912%29.webm/Onesime_Horloger_%281912%29.webm.480p.vp9.webm
+#EXTINF:1380 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Petit ange et son pantin (1923)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Petit_Ange_et_son_pantin_%281923%29.webm/Petit_Ange_et_son_pantin_%281923%29.webm.240p.vp9.webm
+#EXTINF:2940 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Protéa (1913)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Prot%C3%A9a_%281913%29.webm/Prot%C3%A9a_%281913%29.webm.1080p.vp9.webm
+#EXTINF:5280 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Pêcheur d'Islande (1924)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/P%C3%AAcheur_d%27Islande_%281924%29.webm/P%C3%AAcheur_d%27Islande_%281924%29.webm.480p.vp9.webm
+#EXTINF:2160 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Sa tête (1929)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Sa_t%C3%AAte_%281929%29.webm/Sa_t%C3%AAte_%281929%29.webm.1080p.vp9.webm
+#EXTINF:540 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Taris, roi de l'eau (1931)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Taris%2C_roi_de_l%27eau_%281931%29_par_Jean_Vigo.webm/Taris%2C_roi_de_l%27eau_%281931%29_par_Jean_Vigo.webm.1080p.vp9.webm
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Films | Français",The Good Shepherdess and the Evil Princess (1908)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/La_Bonne_Berg%C3%A8re_et_la_Mauvaise_Princesse_%281908%29.webm/La_Bonne_Berg%C3%A8re_et_la_Mauvaise_Princesse_%281908%29.webm.480p.vp9.webm
+#EXTINF:1380 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Un bon petit diable (1923)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/35/Un_bon_petit_diable_%281923%29.webm/Un_bon_petit_diable_%281923%29.webm.240p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",UNE EXCURSION INCOHÉRENTE (1909)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Une_Excursion_incoh%C3%A9rente_%281909%29.webm/Une_Excursion_incoh%C3%A9rente_%281909%29.webm.480p.vp9.webm
+#EXTINF:7020 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Visages d'enfants (1925)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Faces_of_Children_%281925%29_by_Jacques_Feyder.webm/Faces_of_Children_%281925%29_by_Jacques_Feyder.webm.1080p.vp9.webm
+#EXTINF:480 tvg-type="movie" tvg-language="Français" group-title="Films | Français",Zigoto et l'Affaire du collier (1911)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Zigoto_et_l%27affaire_du_collier_%281911%29.webm/Zigoto_et_l%27affaire_du_collier_%281911%29.webm.480p.vp9.webm
+#EXTINF:1800 tvg-type="movie" tvg-language="Français" group-title="Films | Français",À la conquête du pôle (1912)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/The_Conquest_of_the_Pole_%281912%29_.webm/The_Conquest_of_the_Pole_%281912%29_.webm.480p.vp9.webm
+#EXTINF:1560 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E01
+https://upload.wikimedia.org/wikipedia/commons/5/5e/Judex_-_Episode_01_-_L%27Ombre_myst%C3%A9rieuse_%281916%29.webm
+#EXTINF:960 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E02
+https://upload.wikimedia.org/wikipedia/commons/3/3d/Judex_-_Episode_02_-_L%27Expiation_%281916%29.webm
+#EXTINF:2220 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E03
+https://upload.wikimedia.org/wikipedia/commons/1/10/Judex_-_Episode_03_-_La_Meute_fantastique_%281916%29.webm
+#EXTINF:1560 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E04
+https://upload.wikimedia.org/wikipedia/commons/0/0c/Judex_-_Episode_04_-_Le_Secret_de_la_tombe_%281916%29.webm
+#EXTINF:1560 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E05
+https://upload.wikimedia.org/wikipedia/commons/f/f7/Judex_-_Episode_05_-_Le_moulin_tragique_%281916%29.webm
+#EXTINF:1380 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E06
+https://upload.wikimedia.org/wikipedia/commons/3/3f/Judex_-_Episode_06_-_Le_M%C3%B4me_R%C3%A9glisse.webm
+#EXTINF:1800 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E07
+https://upload.wikimedia.org/wikipedia/commons/b/b6/Judex_-_Episode_07_-_La_Femme_en_noir_%281916%29.webm
+#EXTINF:1440 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E08
+https://upload.wikimedia.org/wikipedia/commons/6/68/Judex_-_Episode_08-_Les_Souterrains_du_ch%C3%A2teau_rouge_%281916%29_.webm
+#EXTINF:1440 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E09
+https://upload.wikimedia.org/wikipedia/commons/4/41/Judex_-_Episode_09_-_When_the_Child_Appears_%281916%29.webm
+#EXTINF:540 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E10
+https://upload.wikimedia.org/wikipedia/commons/b/bf/Judex_-_Episode_10_-_Le_Coeur_de_Jacqueline_%281916%29.webm
+#EXTINF:1560 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E11
+https://upload.wikimedia.org/wikipedia/commons/c/cb/Judex_-_Episode_11_-_L%27Ondine_%281916%29.webm
+#EXTINF:480 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Judex S01 E12
+https://upload.wikimedia.org/wikipedia/commons/1/1a/Judex_-_Episode_12_-_The_Forgiveness_of_Love_%281916%29.webm
+#EXTINF:3120 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E01
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_1.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_1.webm.1080p.vp9.webm
+#EXTINF:1800 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E02
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_2.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_2.webm.1080p.vp9.webm
+#EXTINF:2100 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E03
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ac/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_3.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_3.webm.1080p.vp9.webm
+#EXTINF:2460 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E04
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_4.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_4.webm.1080p.vp9.webm
+#EXTINF:1980 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E05
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_5.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_5.webm.1080p.vp9.webm
+#EXTINF:1500 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E06
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_6.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_%C3%A9pisode_6.webm.1080p.vp9.webm
+#EXTINF:2760 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E07
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_7.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_7.webm.1080p.vp9.webm
+#EXTINF:2580 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E08
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_8.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_8.webm.1080p.vp9.webm
+#EXTINF:2160 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E09
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_9.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_9.webm.1080p.vp9.webm
+#EXTINF:2700 tvg-type="series" tvg-language="Français" group-title="Séries | Français",La Maison du mystère S01 E10
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_10.webm/La_Maison_du_myst%C3%A8re_%281923%29%2C_episode_10.webm.1080p.vp9.webm
+#EXTINF:1860 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E01
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Les_Vampires_-_La_t%C3%AAte_coup%C3%A9e_%281915%29.webm/Les_Vampires_-_La_t%C3%AAte_coup%C3%A9e_%281915%29.webm.240p.vp9.webm
+#EXTINF:780 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E02
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Les_Vampires_-_La_Bague_qui_tue_%281915%29.webm/Les_Vampires_-_La_Bague_qui_tue_%281915%29.webm.240p.vp9.webm
+#EXTINF:2340 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E03
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Les_Vampires_-_Le_Cryptogramme_rouge_%281915%29.webm/Les_Vampires_-_Le_Cryptogramme_rouge_%281915%29.webm.240p.vp9.webm
+#EXTINF:1800 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E04
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f5/Les_Vampires_-_Le_Spectre_%281916%29.webm/Les_Vampires_-_Le_Spectre_%281916%29.webm.240p.vp9.webm
+#EXTINF:2100 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E05
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/Les_Vampires_-_L%27Evasion_du_mort_%281916%29.webm/Les_Vampires_-_L%27Evasion_du_mort_%281916%29.webm.240p.vp9.webm
+#EXTINF:2880 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E09
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Les_Vampires_-_L%27Homme_des_poisons_%281916%29.webm/Les_Vampires_-_L%27Homme_des_poisons_%281916%29.webm.240p.vp9.webm
+#EXTINF:3300 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Les Vampires S01 E10
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Les_Vampires_-_Les_Noces_sanglantes_%281916%29.webm/Les_Vampires_-_Les_Noces_sanglantes_%281916%29.webm.240p.vp9.webm
+#EXTINF:1020 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E01 La communauté du partage
+https://videos.domainepublic.net/static/streaming-playlists/hls/a5119b63-221e-4e7e-88bc-fa61b5f17db6/78b23c20-63cf-42ff-aa74-e998633095ff-master.m3u8
+#EXTINF:960 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E03 Le mur invisible
+https://videos.domainepublic.net/static/streaming-playlists/hls/3696f708-3143-4e79-a771-1425f38b15ee/9991f400-1d0c-4f8e-9552-b822ef576fe3-master.m3u8
+#EXTINF:1080 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E04 La guerre c’est la paix, le partage c’est la privatisation
+https://videos.domainepublic.net/static/streaming-playlists/hls/5aab5d0a-9ac0-47a2-91cc-c50b52af82d5/58ea3b87-11c1-4e06-925f-337356517212-master.m3u8
+#EXTINF:900 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E05 L’art et la manière de faire des profits
+https://videos.domainepublic.net/static/streaming-playlists/hls/ede03b82-6b33-4d71-972a-d099ffc3fb19/1129ed0c-73a1-4e12-ad05-e6835b8d6a64-master.m3u8
+#EXTINF:960 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E06 Rien que pour vos yeux
+https://videos.domainepublic.net/static/streaming-playlists/hls/2678b900-6382-4f95-9c7f-241f24de6cf2/42cf860c-04a8-4a23-aa19-d4486c479abb-master.m3u8
+#EXTINF:1080 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E07 Ni pilule bleue, ni pilule rouge
+https://videos.domainepublic.net/static/streaming-playlists/hls/01e5f3c3-edde-46bd-b5b4-f03d80fabd60/3521ed18-3e61-4211-8c4d-f56623b18aea-master.m3u8
+#EXTINF:1080 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Share Alike (VF) S01 E08 Ensemble, tout devient possible
+https://videos.domainepublic.net/static/streaming-playlists/hls/cd876cae-da30-43b3-98ec-bdf7e1689b16/a4ed9bcf-04e2-4477-b5b0-106f712439c4-master.m3u8
+#EXTINF:2760 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E01
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/Tih_Minh_%281918%29%2C_part_1.webm/Tih_Minh_%281918%29%2C_part_1.webm.1080p.vp9.webm
+#EXTINF:1740 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E02
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Tih_Minh_%281918%29%2C_part_2.webm/Tih_Minh_%281918%29%2C_part_2.webm.1080p.vp9.webm
+#EXTINF:2100 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E03
+https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Tih_Minh_%281918%29%2C_part_3.webm/Tih_Minh_%281918%29%2C_part_3.webm.1080p.vp9.webm
+#EXTINF:1680 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E04
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Tih_Minh_%281918%29%2C_part_4.webm/Tih_Minh_%281918%29%2C_part_4.webm.1080p.vp9.webm
+#EXTINF:1560 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E05
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b7/Tih_Minh_%281918%29%2C_part_5.webm/Tih_Minh_%281918%29%2C_part_5.webm.1080p.vp9.webm
+#EXTINF:1800 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E06
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/Tih_Minh_%281918%29%2C_part_6.webm/Tih_Minh_%281918%29%2C_part_6.webm.1080p.vp9.webm
+#EXTINF:1620 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E07
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Tih_Minh_%281918%29%2C_part_7.webm/Tih_Minh_%281918%29%2C_part_7.webm.1080p.vp9.webm
+#EXTINF:1680 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E08
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Tih_Minh_%281918%29%2C_part_8.webm/Tih_Minh_%281918%29%2C_part_8.webm.1080p.vp9.webm
+#EXTINF:1740 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E09
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Tih_Minh_%281918%29%2C_part_9.webm/Tih_Minh_%281918%29%2C_part_9.webm.1080p.vp9.webm
+#EXTINF:2100 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E10
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Tih_Minh_%281918%29%2C_part_10.webm/Tih_Minh_%281918%29%2C_part_10.webm.1080p.vp9.webm
+#EXTINF:1860 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E11
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Tih_Minh_%281918%29%2C_part_11.webm/Tih_Minh_%281918%29%2C_part_11.webm.1080p.vp9.webm
+#EXTINF:1860 tvg-type="series" tvg-language="Français" group-title="Séries | Français",Tih Minh S01 E12
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Tih_Minh_%281918%29%2C_part_12.webm/Tih_Minh_%281918%29%2C_part_12.webm.1080p.vp9.webm
+#EXTINF:3600 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",317
+https://videos.domainepublic.net/static/streaming-playlists/hls/8d5146f6-c4a7-4b1a-879c-bcadfe58d8c5/696aa47e-b4b4-4618-9825-2857965a9892-master.m3u8
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",A nos cantines
+https://videos.domainepublic.net/static/streaming-playlists/hls/208f2f5f-26b4-49e1-9d87-310b4d0a666d/4bb2c4c2-328e-40e9-9062-41eed694679b-master.m3u8
+#EXTINF:2700 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Amour·s
+https://videos.domainepublic.net/static/streaming-playlists/hls/7aaf36f4-d201-42b2-831e-fd45264d5222/754c5859-9d8f-42b7-b004-965374479765-master.m3u8
+#EXTINF:2100 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",C'est nous qui font
+https://videos.cemea.org/static/web-videos/e5e9d3c3-a032-430b-8af4-8a3abe7cf37c-384.mp4
+#EXTINF:780 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Chronique Urbaine : cité Bassens
+https://videos.domainepublic.net/static/streaming-playlists/hls/478671bd-b0e1-452a-8994-9148f829a4f6/cfb51634-8da1-4e74-9b12-408cd76a539e-master.m3u8
+#EXTINF:1740 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",EST-CE QUE VOUS ÊTES D'ACCORD ?
+https://videos.domainepublic.net/static/streaming-playlists/hls/df163538-5cb4-47d5-ae8f-791fb9ffb529/d4e8f92c-e5ff-4128-baaf-a9c11de2719e-master.m3u8
+#EXTINF:1800 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Jamais sans toi mon toit
+https://videos.domainepublic.net/static/streaming-playlists/hls/bd39b2c3-7b9b-4450-a560-8bad4f2b50ac/dce94644-bada-4b14-815a-ff2637191ed3-master.m3u8
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Le cœur tout enflé
+https://videos.domainepublic.net/static/streaming-playlists/hls/f1172277-7a03-4a69-bfb3-b0693b73ed6d/e03a01ca-6b5b-4d6d-be88-7bb9c913937c-master.m3u8
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Lutte des corps
+https://videos.domainepublic.net/static/streaming-playlists/hls/54216674-d24a-43bd-afdd-d892c9ee4e6d/f9e06492-efda-4862-9198-265dd786431b-master.m3u8
+#EXTINF:3900 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Marges de manœuvre
+https://videos.domainepublic.net/static/streaming-playlists/hls/387503a0-267e-42ee-9b31-3377dc8f5f60/a0b0c310-ed8c-4f0d-b0a0-80d341f5d832-master.m3u8
+#EXTINF:1200 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Marseille, capitale de la rupture
+https://videos.domainepublic.net/static/streaming-playlists/hls/46c46791-c348-4b8d-988c-87d26e9a2338/0127feeb-5951-4a2d-9034-d55847664f78-master.m3u8
+#EXTINF:600 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Montreurs d’images
+https://videos.domainepublic.net/static/streaming-playlists/hls/c3aec581-924d-450b-8631-8467a4c00ccf/4e73c9a6-4407-49fc-a7fb-0235ac7778ee-master.m3u8
+#EXTINF:1140 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Météores
+https://videos.domainepublic.net/static/streaming-playlists/hls/ae2ed47d-abf5-4ed5-b4ab-73ee894198d9/f2bec11d-2edb-4f73-8faf-508992e34340-master.m3u8
+#EXTINF:1020 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Noailles le nid d’abeilles
+https://videos.domainepublic.net/static/streaming-playlists/hls/7908cba3-ac3d-426a-844d-cff37f990055/d9bc7be3-cf64-4ed8-9752-15226bdf9058-master.m3u8
+#EXTINF:1800 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Otium vitae
+https://videos.domainepublic.net/static/streaming-playlists/hls/a724efd1-d5f9-46c9-9cc8-bd401df17f31/247eac5d-8e39-4f66-acb1-986f5091c8a8-master.m3u8
+#EXTINF:6420 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Où je vais ?
+https://videos.domainepublic.net/static/streaming-playlists/hls/cd9a67f8-33cf-4a67-8ff9-e923c25ef7cf/26f32da8-4afe-4499-b6c6-1ff3c9ce34da-master.m3u8
+#EXTINF:4380 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Quelque chose à dire - un documentaire d'Alain Clément et Christophe Le Poëc
+https://videos.cemea.org/static/web-videos/4bec4f23-45a7-4428-96eb-8616af4be9cc-1080.mp4
+#EXTINF:660 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Scène de ménage chez les gauchistes
+https://videos.domainepublic.net/static/streaming-playlists/hls/7c70282e-d1b7-411f-8e20-0502402787cd/cc78f548-603b-49f8-ac5f-159df03c8bfb-master.m3u8
+#EXTINF:1140 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Sous les paillettes la marge
+https://videos.domainepublic.net/static/streaming-playlists/hls/b50676a4-5bf4-4dcb-b2ee-725350671f48/2aaf3184-6f6d-4919-8c3d-694ede55d497-master.m3u8
+#EXTINF:2400 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Un moment du faux
+https://videos.domainepublic.net/static/streaming-playlists/hls/c2875c87-2654-493c-8981-5b5a7133ba5f/b4dccb2d-f7d9-41d8-8130-caddf3303d6b-master.m3u8
+#EXTINF:720 tvg-type="movie" tvg-language="Français" group-title="Documentaires | Français",Varsovie
+https://videos.domainepublic.net/static/streaming-playlists/hls/7cb13d6d-c80f-46ab-b91a-8d16507f758d/e221ee26-b565-4874-8c7f-ca6ee16995d8-master.m3u8
